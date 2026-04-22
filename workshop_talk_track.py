@@ -15,6 +15,13 @@
 # MAGIC
 # MAGIC **What you need:** A Databricks workspace (free edition works). If you do not have one, sign up at **databricks.com/try**.
 # MAGIC
+# MAGIC ### How to import this workshop into your workspace
+# MAGIC 1. In your Databricks workspace, click **Workspace** in the left sidebar
+# MAGIC 2. Navigate to your user folder
+# MAGIC 3. Click the **...** menu (or right-click) and select **Import**
+# MAGIC 4. Select **URL** and paste: `https://github.com/sepidehtaba/workshop`
+# MAGIC 5. Click **Import**. This will import both notebooks into your workspace.
+# MAGIC
 # MAGIC ---
 
 # COMMAND ----------
